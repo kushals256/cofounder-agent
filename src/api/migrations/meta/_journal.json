@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1777198432986,
+      "tag": "0000_tiresome_metal_master",
+      "breakpoints": true
+    }
+  ]
+}
